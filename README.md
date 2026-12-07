@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Food Analyst Bot: Telegram bot that analyzes food photos and tracks your nutrition — powered by Claude AI" width="100%"></p>
+
 <div align="center">
 
 # Food Analyst Bot
@@ -109,12 +111,14 @@ Deployed on Zeabur via GitHub CI/CD. Two services are configured: the bot (`zeab
 - **Jan 2026** — Added web dashboard for health monitoring and live leaderboards; implemented Redis-backed scoring system (0–1000 pts); added fiber and hydration tracking; enhanced `/goals` with AI-guided and manual entry flows; fixed feedback listener stacking and various deployment issues
 - **Dec 2025** — Fixed progress command errors; allowed nutrition progress to exceed 100%; resolved multiple syntax errors in goal loading and encryption setup
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
