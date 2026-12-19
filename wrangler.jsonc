@@ -22,7 +22,7 @@
     "BOT_USERNAME": "FoodAnalystBot",
     "BOT_NAME": "food-analyst"
   },
-  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "3ad00dcf4ba74a04952cc21a20f078d5" }],
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "465e3b40d04941e9a3397ef0b25b2b6a" }],
   "services": [{ "binding": "LLM", "service": "thebooleanjulian-llm" }],
   // 23:59 SGT daily summary
   "triggers": { "crons": ["59 15 * * *"] },
