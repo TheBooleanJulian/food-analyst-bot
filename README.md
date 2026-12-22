@@ -45,7 +45,9 @@ Food Analyst Bot is a Telegram bot for anyone who wants effortless nutrition tra
 
 ## Screenshots
 
-_Screenshots coming soon._
+The web leaderboard, shown with demo users. The Telegram chat itself is not shown here.
+
+![Web leaderboard with today's entries, scores and goal breakdown](docs/screenshots/leaderboard.png)
 
 ## Quick Start
 
